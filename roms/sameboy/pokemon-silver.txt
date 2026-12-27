@@ -1,0 +1,92 @@
+STREAM EFFECT PROPOSALS: POKEMON SILVER (Game Boy Color, SameBoy)
+Emulator: SameBoy
+Game: Pokémon Silver Version (Game Boy Color)
+Author: kiyansh13karan
+
+=====================================================
+1. LUGIA'S WHIRLWIND (FORCED PARTY SWITCH)
+=====================================================
+Viewer Trigger:
+  Chat command `!whirlwind` or Crowd Control button "Lugia's Whirlwind" (150 coins).
+
+In-Game Result:
+  A gust sweeps across the battlefield, forcing the player's active Pokémon to
+  swap out immediately for a randomly chosen healthy Pokémon from their party
+  without costing the opponent a turn.
+
+Conditions & Cooldowns:
+  - Allowed only during an active wild or trainer battle when the player is idle
+    at the battle command menu (not mid-animation or during dialogue).
+  - Requires at least 2 non-fainted Pokémon in the player's party.
+  - Disabled on the title screen, overworld, menus, and during link battles.
+  - Global cooldown: 120 seconds. Per-viewer cooldown: 8 minutes.
+
+=====================================================
+2. STORM CALL (BATTLE RAIN DANCE)
+=====================================================
+Viewer Trigger:
+  Channel point redeem "Summon Johto Storm" or command `!raindance` (120 coins).
+
+In-Game Result:
+  Triggers Rain Dance weather on the current battle field for 5 turns, boosting
+  Water-type moves by 50%, weakening Fire-type moves by 50%, and giving Thunder
+  100% accuracy.
+
+Conditions & Cooldowns:
+  - Allowed only during an active battle when no weather effect (Rain or Sunny
+    Day) is already active.
+  - Cannot activate while a move animation, fainting sequence, or capture check
+    is in progress.
+  - Global cooldown: 90 seconds. Per-viewer cooldown: 6 minutes.
+
+=====================================================
+3. POKEGEAR RADIO STATIC (D-PAD INVERSION)
+=====================================================
+Viewer Trigger:
+  Chat command `!static` or Crowd Control button "Pokégear Jam" (100 coins).
+
+In-Game Result:
+  Garbled radio static scrambles the player's movement controls for 12 seconds,
+  inverting Up/Down and Left/Right inputs while walking or cycling across Johto
+  and Kanto routes.
+
+Conditions & Cooldowns:
+  - Allowed only during free overworld movement (walking, surfing, or biking).
+  - Disabled inside menus, PC storage, battles, cutscenes, and title/naming
+    screens.
+  - Cannot stack with itself while already active.
+  - Global cooldown: 75 seconds. Per-viewer cooldown: 5 minutes.
+
+=====================================================
+4. KURT'S EMERGENCY BERRY (CLUTCH HEAL)
+=====================================================
+Viewer Trigger:
+  Channel point redeem "Emergency Berry" or command `!berry` (180 coins).
+
+In-Game Result:
+  Heals the player's active lead Pokémon by 30 HP (up to its Max HP) and cures
+  Poison or Paralysis if present, potentially saving a Nuzlocke or speedrun
+  attempt from a wipe.
+
+Conditions & Cooldowns:
+  - Allowed only during an active battle when the lead Pokémon has at least 1 HP
+    and is either below 40% Max HP or afflicted with Poison/Paralysis.
+  - Cannot revive fainted Pokémon and does not consume an item from the Bag.
+  - Global cooldown: 180 seconds. Per-viewer cooldown: 10 minutes.
+
+=====================================================
+5. ROCKET AMBUSH (FORCED WILD ENCOUNTER)
+=====================================================
+Viewer Trigger:
+  Chat command `!ambush` or Crowd Control button "Wild Ambush" (110 coins).
+
+In-Game Result:
+  Bypasses any active Repel and immediately triggers a wild Pokémon encounter
+  pulled from the current route, cave, or water tile's encounter table.
+
+Conditions & Cooldowns:
+  - Allowed only while the player is moving freely in an overworld zone that has
+    a valid wild encounter table (routes, caves, surfing tiles).
+  - Disabled in towns, Poké Marts, Pokémon Centers, gyms, menus, dialogue, and
+    active battles.
+  - Global cooldown: 90 seconds. Per-viewer cooldown: 6 minutes.
